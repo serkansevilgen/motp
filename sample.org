@@ -1,0 +1,30 @@
+#+TITLE: Sample Academic Paper with Org-Mode
+#+AUTHOR: Jane Doe
+#+OPTIONS: toc:nil
+#+bibliography: references.bib
+
+* Introduction
+This is a sample document demonstrating the features of our Org-to-PDF pipeline. It supports standard Org-mode syntax and processes citations using the =--citeproc= engine.
+
+* Formatting Features
+You can use standard Org-mode formatting:
+- *Bold text* for emphasis.
+- /Italic text/ for titles or nuance.
+- [[https://pandoc.org][External links]] to useful resources.
+
+** New Paragraphs
+Just leave a blank line between blocks of text to create a new paragraph. This is essential for readability in academic writing.
+
+* Images
+To include an image, simply add its path:
+#+CAPTION: A placeholder image
+# [[./path/to/image.png]]
+/(Note: Uncomment and provide a real path to include an image in your PDF.)/
+
+* Bibliography and Citations
+Citations are handled automatically. For example, we can cite a work by Knuth [cite:@knuth1984] or a more recent study [cite:@doe2023]. 
+
+All cited works will appear in the "References" section below.
+
+* References
+# The bibliography will be automatically inserted here by Pandoc.
