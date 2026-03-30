@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Usage: ./convert.sh file.org   or   ./convert.sh file.md
-# On macOS, you can also use the .command wrapper for drag-and-drop.
+# On macOS, you can drag files onto "Convert to PDF.app" instead.
 # Generates both a PDF (for preview) and a .tex file (for conference submission).
 
 if [ -z "$1" ]; then

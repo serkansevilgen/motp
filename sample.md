@@ -20,6 +20,16 @@ You can use standard Markdown formatting:
 
 Just leave a blank line between blocks of text to create a new paragraph. This is essential for readability in academic writing.
 
+# Tables
+
+| Method       | Precision | Recall | F1 Score |
+|--------------|-----------|--------|----------|
+| Baseline     | 0.72      | 0.68   | 0.70     |
+| Our Approach | **0.89**  | **0.85** | **0.87** |
+| Human Expert | 0.91      | 0.90   | 0.91     |
+
+Table: Comparison of methods on the benchmark dataset.
+
 # Images
 
 To include an image, use the standard syntax:
